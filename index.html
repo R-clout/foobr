@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login/Registration</title>
+  <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="" id="login">
+  <div class="relative flex min-h-screen flex-col justify-center overflow-hidden bg-amber-100">
+    <div class="mx-auto w-full max-w-lg px-4 pb-8 pt-10 sm:px-4 min-h-screen flex justify-center flex-col grow bg-white">
+      <h2 class="text-2xl font-bold text-[#4A4A4A]">Welcome Back,</h2>
+      <p>We've missed you! lets get your favorites on the way.</p>
+      <form id="login-form">
+        <p class="text-center my-3 text-red-500 font-bold" id="error-message"></p>
+        <input type="email" placeholder="Email" required name="email"
+          class="w-full mb-4 px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-red-400" id="email" />
+        <input type="password" placeholder="Password" required name="password"
+          class="w-full mb-4 px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-red-400"
+          id="password" />
+        <button class="w-full bg-red-500 text-white py-2 rounded hover:bg-red-600 transition" id="loginButton"
+          type="submit">Login</button>
+      </form>
+      <p class="mt-4 text-sm text-center text-gray-600">
+        Don't have an account?
+        <a href="./registration.html" class="text-red-500 font-semibold">Register</a>
+      </p>
+    </div>
+  </div>
+  <script src="./script.js">
+
+  </script>
+</body>
+
+
+</html>
